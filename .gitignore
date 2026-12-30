@@ -1,0 +1,17 @@
+# 编译输出与本地环境文件，不进仓库
+x64/
+Debug/
+Release/
+SleepTimerWin/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.ipch
+*.aps
+*.user
+*.log
+.vs/
+
+# Git 自身（本仓库嵌在 SVN 工作副本里时可能被上级看到）
+.git/
