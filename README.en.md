@@ -81,6 +81,7 @@ SleepTimerWin.rc / .ico      icon and version resources
 framework.h / targetver.h    precompiled header helpers
 docs/*.png                   UI screenshots (Chinese summary/usage, English en_summary/en_usage)
 README.md / README.en.md     Chinese / English readme, each linking to the other
+LICENSE                      MIT license text
 ```
 
 ## Known limitations
@@ -91,4 +92,6 @@ README.md / README.en.md     Chinese / English readme, each linking to the other
 
 ## License
 
-Copyright held by the author. This repository ships **without an open-source license**; it is provided for learning and reference only. Please do not redistribute without permission.
+Released under the [MIT License](LICENSE), Copyright (c) 2025-2027 bluelightning99.
+
+You are free to use, modify and redistribute it, including commercially, as long as the copyright notice and the licence text are kept. The software is provided "as is", without warranty of any kind.

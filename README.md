@@ -81,6 +81,7 @@ SleepTimerWin.rc / .ico      图标与版本资源
 framework.h / targetver.h    预编译头相关
 docs/*.png                   界面截图（中文 summary/usage、英文 en_summary/en_usage）
 README.md / README.en.md     中文 / 英文说明，互为入口
+LICENSE                      MIT 许可证文本
 ```
 
 ## 已知限制
@@ -91,4 +92,6 @@ README.md / README.en.md     中文 / 英文说明，互为入口
 
 ## 许可
 
-版权归作者所有，本仓库未附开源许可证；仅供学习参考，未经许可请勿再分发。
+本项目以 [MIT 许可证](LICENSE) 开源，Copyright (c) 2025-2027 bluelightning99。
+
+你可以自由使用、修改、分发，包括商业用途，只需保留版权声明与许可证文本；软件按“现状”提供，不附带任何担保。
