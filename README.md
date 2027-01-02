@@ -1,5 +1,7 @@
 # SleepTimerWin / SlTimer
 
+**中文** | [English](README.en.md)
+
 Windows 上的**强制睡眠定时器**：命令行指定“多少分钟后”或“几点”进入睡眠，到点不跟你商量。最初为**家长限制小孩用机时长**而写，也适合当“别熬夜”的硬约束用。
 
 部署时程序被改名为 `SlTimer.exe`，界面文案里的程序名一律跟随实际 exe 文件名，不改代码也能改名使用。
@@ -16,6 +18,7 @@ Windows 上的**强制睡眠定时器**：命令行指定“多少分钟后”�
 | 可撤销 | `/close` 向运行中的实例发退出请求，正常退出并落日志；进入最后 10 秒后拒绝撤销（设计如此） |
 | 日志可回退 | 优先写 exe 同目录；目录不可写（如 `C:\Windows`）自动回退到 `%LOCALAPPDATA%\SlTimer\SleepTimerWin.log`，并记一条 `WARN` |
 | 可追溯 | `START` / `EXIT` / `CLOSE` 行都带 pid，可与任务管理器对号；两侧日志能看出“谁关了谁” |
+| 中英双语 | 界面语言跟随 Windows 界面语言：中文系统显示中文、英文系统显示英文；英文界面单独加宽并换用 `Segoe UI`；日志始终是中文 |
 
 ## 用法
 
@@ -32,6 +35,16 @@ SlTimer /close    关闭正在运行的实例（只取消定时，不会立即�
 ![启动摘要](docs/summary.png)
 
 ![参数错误的用法窗](docs/usage.png)
+
+## 界面语言
+
+界面语言在启动时按 Windows 界面语言判定一次：简/繁中文系统用中文，其余用英文。英文界面窗口自动加宽（逻辑宽度 440 → 520），字体由「微软雅黑」换成 `Segoe UI`。日志始终是中文；窗口类名、互斥体名、日志文件名不随语言变化，跨进程通信与日志检索不受影响。
+
+![英文启动摘要](docs/en_summary.png)
+
+![英文参数错误用法窗](docs/en_usage.png)
+
+想在中英文系统上互查效果，可用 `/lang:en`、`/lang:zh` 临时指定本次运行的界面语言（例：`SlTimer /lang:en 2`）。这两个参数只切换语言，不参与时长判定，也不出现在启动摘要和用法示例里。
 
 ## 日志
 
@@ -66,7 +79,8 @@ SleepTimerWin.cpp            全部实现（WinMain、窗口过程、自绘、�
 SleepTimerWin.vcxproj        VS 工程
 SleepTimerWin.rc / .ico      图标与版本资源
 framework.h / targetver.h    预编译头相关
-docs/*.png                   界面截图
+docs/*.png                   界面截图（中文 summary/usage、英文 en_summary/en_usage）
+README.md / README.en.md     中文 / 英文说明，互为入口
 ```
 
 ## 已知限制
